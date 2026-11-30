@@ -155,8 +155,11 @@ body {
 }
 
 .publication-links .button {
-  min-width: 5.1rem;
+  gap: 0.42rem;
+  min-height: 2.75rem;
+  padding-inline: clamp(0.6rem, 2.6vw, 1rem);
   font-family: "Google Sans", sans-serif;
+  font-size: clamp(0.875rem, 3vw, 1rem);
 }
 
 .publication-links .button:disabled {
